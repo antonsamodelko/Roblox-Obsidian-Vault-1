@@ -1,6 +1,6 @@
 # Skip Stone Sea - Overhaul v0.20 (2026-12-25)
 
-> **Status: built and tested in Studio. NOT published, no Robux spent, nothing uploaded.** The private game still runs v0.19.
+> **Status: live in the private game as part of v0.21** (place version 14, 2026-12-25). Tested in Studio. No Robux spent, nothing uploaded.
 > Follows [[Skip Stone Sea - Polish & Fixes v0.19 (2026-12-25)]]. Your brief: `docs/MASTER_BRIEF-V0.20.md` in the project (branch `v0.20-overhaul`, way back: tag `backup-before-v0.20`).
 
 ## 1. What changed

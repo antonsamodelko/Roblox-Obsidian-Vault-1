@@ -2,7 +2,7 @@ Playtest Cycle: 1 / 4 (Next full Studio + phone playtest on prompt 4)
 
 # Skip Stone Sea - Throw Feel, Reveals & Luck v0.21 (2026-12-25)
 
-> **Status: built, NOT published. Nothing was seen in Studio yet:** this was prompt 1 of the cycle, so only automatic checks ran. No Robux spent, nothing uploaded, none of the other 71 animals built.
+> **Status: live in your private game** (place version 14, 2026-12-25 21:53 UTC, still private). It got a short Studio check before publishing, not the full playtest. No Robux spent, nothing uploaded, none of the other 71 animals built.
 > Follows [[Skip Stone Sea - Overhaul v0.20 (2026-12-25)]]. Your brief: `docs/MASTER_BRIEF-V0.21.md` (branch `v0.21-feel-and-luck`, way back: tag `backup-before-v0.21`).
 
 ## 1. What changed
@@ -66,11 +66,11 @@ Playtest Cycle: 1 / 4 (Next full Studio + phone playtest on prompt 4)
 ## 3. Tests
 
 - **Automatic:** all 12 checks pass (2,460 single tests, world audit, Selene, StyLua, Rojo build). luau-lsp shows nothing new.
-- **Seen in Studio:** nothing.
-- **Not tested:** how all of this looks and sounds, phones, two players, the message between servers, saving on a real server.
+- **Studio, short check before publishing:** all ten shows ran from real throws without script errors. The Primordial card and the Epic side card with a Frozen turtle look right. Three dives in a row showed the same animals.
+- **Not tested:** how the shows look in motion and sound, the other eight cards, phones, two players, the message between servers, saving on a real server.
 
 ## 4. Next
 
 1. The other 71 animals (your next prompt).
 2. Full Studio and phone playtest on prompt 4 of the cycle.
-3. Publishing needs a new yes from you.
+3. The next publish needs a new yes from you.
