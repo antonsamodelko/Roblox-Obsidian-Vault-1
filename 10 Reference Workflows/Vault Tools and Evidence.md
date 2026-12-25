@@ -11,6 +11,8 @@ Use the bundled local search and checker to find references and keep the library
 
 ## Search and read
 
+> On this PC Python comes only with Blender, so write `D:\RobloxDev\_tools\blender\5.3\python\bin\python.exe` instead of `python`. For looking things up use the faster search in [[Context Retrieval Workflow]], which also shows the lines to read.
+
 From this vault's root folder, run:
 
 ```shell
