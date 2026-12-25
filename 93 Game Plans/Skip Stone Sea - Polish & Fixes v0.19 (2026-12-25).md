@@ -1,6 +1,6 @@
 # Skip Stone Sea - Polish & Fixes v0.19 (2026-12-25)
 
-> **Status: built and tested on this PC. NOT online, no Robux spent.** The private game still has v0.17. After your "Yes, upload" the Pelican and the new Storm Shark are on Roblox: 32 meshes, all checked as Restricted. Ready for your OK to publish privately.
+> **Status: LIVE in your private game since 2026-12-25, 19:53 UTC (place version 13). Still private, no Robux spent.** It also brings everything from v0.18. After your "Yes, upload" the Pelican and the new Storm Shark are on Roblox: 32 meshes, all checked as Restricted. I opened the published version in Studio: it reads 0.19.0 and starts without script errors. Not tested: a real phone, a second account, real saves.
 > Follows [[Skip Stone Sea - Master Plan Progress v0.18 (2026-12-25)]]. Your brief: `docs/MASTER_BRIEF-V0.19.md` in the project.
 
 ## The 15 items
@@ -27,7 +27,7 @@
 
 - Small news messages covered the results card on phones. They now start below it.
 - In Settings on phones, the small text ran under the ON/OFF switches.
-- A dark shape in the sky was the underside of the Aquarium. It is now far below the sea. The live v0.17 has this fault too.
+- A dark shape in the sky was the underside of the Aquarium. It is now far below the sea. The old v0.17 had this fault too.
 - The old economy simulation bought Grip but did not count what it does. That is why Grip looked even worse than it was.
 
 ## Before and after
@@ -81,12 +81,11 @@
 2. The real proof: a second account in the private game (step 8 below).
 
 **Your decisions**
-1. Publish v0.19 privately to place 75010637376914?
-2. Later, not urgent: merge animal pieces to save more draw calls? It means uploading many animals again.
+1. Later, not urgent: merge animal pieces to save more draw calls? It means uploading many animals again.
 
 ## 10-minute test: your phone and a second account
 
-*After the private publish. Write down the phone model.*
+*v0.19 is online, so you can start. Write down the phone model.*
 
 1. **Min 0-1:** Join with your own account. Is your old progress there (Shells, islands, animals, pets)? Is the Aquarium button grey with "Loading Ocean..." if you are quick?
 2. **Min 1-2:** Throw three times on Sunny Cove. Do the animals look new right away? Does any message cover the result?

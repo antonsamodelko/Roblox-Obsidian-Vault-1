@@ -1,6 +1,6 @@
 # Skip Stone Sea - Master Plan Progress v0.18 (2026-12-25)
 
-> **Status: built on this PC, NOT in the online game.** The private game still has v0.17. Follows [[Skip Stone Sea - Aquarium v0.17 (2026-12-24)]]. The plan itself is in the project: `docs/MASTER_BRIEF.md`, the list of steps in `docs/MASTER_DEVELOPMENT_ROADMAP.md`.
+> **Status: LIVE in the private game since 2026-12-25, as part of v0.19** ([[Skip Stone Sea - Polish & Fixes v0.19 (2026-12-25)]]). Follows [[Skip Stone Sea - Aquarium v0.17 (2026-12-24)]]. The plan itself is in the project: `docs/MASTER_BRIEF.md`, the list of steps in `docs/MASTER_DEVELOPMENT_ROADMAP.md`.
 
 ## What is new
 
