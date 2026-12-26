@@ -2,7 +2,7 @@ Playtest Cycle: 2 / 4 (Next full Studio + phone playtest on prompt 4)
 
 # Skip Stone Sea - Batch Report 25 Animals (Batch 1)
 
-> **Status (2026-12-25): all 25 are built, on this PC only.** Nothing uploaded, nothing published, no Robux spent. They wait for your look at the sheets and your "Yes, upload."
+> **Status (2026-12-25): all 25 are built and, after your "Yes, upload", uploaded as Restricted.** Not published, no Robux spent. The other 46: [[Skip Stone Sea - Batch Report 46 Animals (Batch 2 and 3)]].
 > Branch `v0.22-animals-batch-1`, way back: tag `backup-before-animals-batch1`. Follows [[Skip Stone Sea - Throw Feel, Reveals & Luck v0.21 (2026-12-25)]].
 
 ## 1. What changed
