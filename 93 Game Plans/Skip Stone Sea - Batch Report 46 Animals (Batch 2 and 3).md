@@ -2,7 +2,7 @@ Playtest Cycle: 3 / 4 (Next full Studio + phone playtest on prompt 4)
 
 # Skip Stone Sea - Batch Report 46 Animals (Batch 2 and 3)
 
-> **Status (2026-12-25): the last 46 are built, on this PC only.** Nothing of them is uploaded or published, no Robux spent. They wait for your look at the sheets and your "Yes, upload."
+> **Status (2026-12-25): the last 46 are built and, after your "Yes, upload", uploaded as Restricted.** In the game files on this PC, not published, no Robux spent.
 > With them all 262 animals have a new model. Branch `v0.22-animals-batch-1`. Follows [[Skip Stone Sea - Batch Report 25 Animals (Batch 1)]] (those 25 are uploaded, not published).
 
 ## 1. What changed
@@ -67,22 +67,22 @@ Playtest Cycle: 3 / 4 (Next full Studio + phone playtest on prompt 4)
 
 ## 2. What was tested
 
-- All 12 automatic checks pass, 0 failures (animal data: 2,390). luau-lsp: only old notes, none in the animal files.
+- All 12 automatic checks pass, 0 failures (animal data: 2,620). luau-lsp: only old notes, none in the animal files.
 - All 46 looked at from four sides and in movement, as pictures from Blender.
 - Card size: calculated, not seen in the game. All 46 stay inside the card.
-- Not tested: the 46 inside Roblox, on a phone, or next to other animals. That needs the upload first.
+- All 1,202 meshes: Restricted, and read back from Roblox equal to what was sent.
+- Not tested: the 46 in the running game, on a phone, or next to other animals.
 
 Good to know:
-- Until the upload these 46 keep their old simple look in the game.
+- In the private game these 46 keep their old simple look until the next publish.
 - The Penguin has 8 pieces and four others have 11, below your 12. That is lighter for phones and nothing is missing.
 - The Magma Dragon has 26 pieces, your upper limit. The Frost Drake and the Prism Sea Dragon have 25.
 - 14 are above 5,000 triangles, all Rare or higher. All stay below your 6,000.
 
 ## 3. What is next
 
-1. You look at the sheets and say what to change, or "Yes, upload."
-2. The next prompt is number 4 of the cycle: full playtest in Studio and on the emulated phone.
-3. Publishing needs its own yes.
+1. The next prompt is number 4 of the cycle: full playtest in Studio and on the emulated phone.
+2. Publishing needs its own yes.
 
 ## Contact sheets
 
